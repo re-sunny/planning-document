@@ -1,0 +1,20 @@
+# Python Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+
+# Generated Assets
+concept.png
+기획서_*.md
+기획서_*.pptx
